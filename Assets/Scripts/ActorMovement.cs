@@ -16,10 +16,10 @@ public class ActorMovement : MonoBehaviour
         if (context.performed)
         {
             agent.SetDestination(transgenders[_counter].position);
+            
+            _counter++;
             if (_counter >= transgenders.Count)
                 _counter = 0;
-            else
-                _counter++;
         }
         
         
