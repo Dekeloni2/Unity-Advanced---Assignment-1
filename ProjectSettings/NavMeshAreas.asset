@@ -11,12 +11,12 @@ NavMeshProjectSettings:
     cost: 1
   - name: Jump
     cost: 2
-  - name: 
-    cost: 1
-  - name: 
-    cost: 1
-  - name: 
-    cost: 1
+  - name: Funges
+    cost: 2
+  - name: TallGrass
+    cost: 1.5
+  - name: Wet
+    cost: 2.5
   - name: 
     cost: 1
   - name: 
