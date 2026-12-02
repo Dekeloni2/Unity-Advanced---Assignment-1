@@ -269,8 +269,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 152931945}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 1, z: -10}
+  m_LocalRotation: {x: -0.00086952356, y: 0.97471637, z: -0.22340652, w: -0.004107207}
+  m_LocalPosition: {x: 0.013717927, y: 3.3589125, z: 6.6388493}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -712,12 +712,16 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1958181373384617521, guid: 699093e31967dcfe9bdadc20bf6b3241, type: 3}
       propertyPath: transgenders.Array.size
-      value: 1
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 1958181373384617521, guid: 699093e31967dcfe9bdadc20bf6b3241, type: 3}
       propertyPath: 'transgenders.Array.data[0]'
       value: 
       objectReference: {fileID: 1624261444}
+    - target: {fileID: 1958181373384617521, guid: 699093e31967dcfe9bdadc20bf6b3241, type: 3}
+      propertyPath: 'transgenders.Array.data[1]'
+      value: 
+      objectReference: {fileID: 1764608372}
     - target: {fileID: 5230649729516275698, guid: 699093e31967dcfe9bdadc20bf6b3241, type: 3}
       propertyPath: m_Camera
       value: 
@@ -725,6 +729,10 @@ PrefabInstance:
     - target: {fileID: 5230649729516275698, guid: 699093e31967dcfe9bdadc20bf6b3241, type: 3}
       propertyPath: m_DefaultActionMap
       value: Actor
+      objectReference: {fileID: 0}
+    - target: {fileID: 5230649729516275698, guid: 699093e31967dcfe9bdadc20bf6b3241, type: 3}
+      propertyPath: m_NotificationBehavior
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5230649729516275698, guid: 699093e31967dcfe9bdadc20bf6b3241, type: 3}
       propertyPath: m_ActionEvents.Array.size
@@ -769,6 +777,10 @@ PrefabInstance:
     - target: {fileID: 8385655448711549269, guid: 699093e31967dcfe9bdadc20bf6b3241, type: 3}
       propertyPath: m_Name
       value: Actor1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8385655448711549269, guid: 699093e31967dcfe9bdadc20bf6b3241, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9156950123076717551, guid: 699093e31967dcfe9bdadc20bf6b3241, type: 3}
       propertyPath: m_LocalPosition.x
@@ -828,6 +840,10 @@ PrefabInstance:
       value: Actor
       objectReference: {fileID: 0}
     - target: {fileID: 1871378577840244544, guid: 27b4c81e39aa3486dacaa10fcfa35ee8, type: 3}
+      propertyPath: m_NotificationBehavior
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1871378577840244544, guid: 27b4c81e39aa3486dacaa10fcfa35ee8, type: 3}
       propertyPath: m_ActionEvents.Array.size
       value: 1
       objectReference: {fileID: 0}
@@ -871,6 +887,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Actor2
       objectReference: {fileID: 0}
+    - target: {fileID: 2679832964887171559, guid: 27b4c81e39aa3486dacaa10fcfa35ee8, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3349408524052138845, guid: 27b4c81e39aa3486dacaa10fcfa35ee8, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1
@@ -913,12 +933,16 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5351300294739127939, guid: 27b4c81e39aa3486dacaa10fcfa35ee8, type: 3}
       propertyPath: transgenders.Array.size
-      value: 1
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 5351300294739127939, guid: 27b4c81e39aa3486dacaa10fcfa35ee8, type: 3}
       propertyPath: 'transgenders.Array.data[0]'
       value: 
       objectReference: {fileID: 1764608372}
+    - target: {fileID: 5351300294739127939, guid: 27b4c81e39aa3486dacaa10fcfa35ee8, type: 3}
+      propertyPath: 'transgenders.Array.data[1]'
+      value: 
+      objectReference: {fileID: 1624261444}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
