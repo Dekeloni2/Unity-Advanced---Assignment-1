@@ -1,0 +1,53 @@
+{
+    "version": 1,
+    "name": "ActorControlls",
+    "maps": [
+        {
+            "name": "Actor",
+            "id": "ecd83094-7261-46e1-a3e1-e53fea1bbeb9",
+            "actions": [
+                {
+                    "name": "Move",
+                    "type": "Button",
+                    "id": "708c27e6-d5f1-44d9-acc8-d2b765c8c4d3",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "661c3fe0-7b72-4da4-a86f-56cd550d33e4",
+                    "path": "<Keyboard>/space",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Keyboard&Mouse",
+                    "action": "Move",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": [
+        {
+            "name": "Keyboard&Mouse",
+            "bindingGroup": "Keyboard&Mouse",
+            "devices": [
+                {
+                    "devicePath": "<Keyboard>",
+                    "isOptional": true,
+                    "isOR": false
+                },
+                {
+                    "devicePath": "<Mouse>",
+                    "isOptional": true,
+                    "isOR": false
+                }
+            ]
+        }
+    ]
+}
