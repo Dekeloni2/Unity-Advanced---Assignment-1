@@ -702,6 +702,11 @@ MonoBehaviour:
   m_ShadowLayerMask: 1
   m_RenderingLayers: 1
   m_ShadowRenderingLayers: 1
+--- !u!95 &2087662680 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 6043999410801238666, guid: 699093e31967dcfe9bdadc20bf6b3241, type: 3}
+  m_PrefabInstance: {fileID: 1493921147816350285}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1493921147816350285
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -710,6 +715,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1958181373384617521, guid: 699093e31967dcfe9bdadc20bf6b3241, type: 3}
+      propertyPath: animator
+      value: 
+      objectReference: {fileID: 2087662680}
     - target: {fileID: 1958181373384617521, guid: 699093e31967dcfe9bdadc20bf6b3241, type: 3}
       propertyPath: transgenders.Array.size
       value: 2
@@ -722,6 +731,10 @@ PrefabInstance:
       propertyPath: 'transgenders.Array.data[1]'
       value: 
       objectReference: {fileID: 1764608372}
+    - target: {fileID: 3734654021831800853, guid: 699093e31967dcfe9bdadc20bf6b3241, type: 3}
+      propertyPath: m_AngularSpeed
+      value: 190
+      objectReference: {fileID: 0}
     - target: {fileID: 5230649729516275698, guid: 699093e31967dcfe9bdadc20bf6b3241, type: 3}
       propertyPath: m_Camera
       value: 
@@ -932,6 +945,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5351300294739127939, guid: 27b4c81e39aa3486dacaa10fcfa35ee8, type: 3}
+      propertyPath: animator
+      value: 
+      objectReference: {fileID: 5605177332682200714}
+    - target: {fileID: 5351300294739127939, guid: 27b4c81e39aa3486dacaa10fcfa35ee8, type: 3}
       propertyPath: transgenders.Array.size
       value: 2
       objectReference: {fileID: 0}
@@ -943,6 +960,10 @@ PrefabInstance:
       propertyPath: 'transgenders.Array.data[1]'
       value: 
       objectReference: {fileID: 1624261444}
+    - target: {fileID: 7114368934508935335, guid: 27b4c81e39aa3486dacaa10fcfa35ee8, type: 3}
+      propertyPath: m_AngularSpeed
+      value: 190
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -959,6 +980,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fc90951787340984690adae455d4fffa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ActorMovement
+--- !u!95 &5605177332682200714 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 184614189258793528, guid: 27b4c81e39aa3486dacaa10fcfa35ee8, type: 3}
+  m_PrefabInstance: {fileID: 5605177332682200710}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &7217211772837204244
 PrefabInstance:
   m_ObjectHideFlags: 0
