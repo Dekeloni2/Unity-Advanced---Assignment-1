@@ -1,44 +1,42 @@
-using System;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.AI;
 using UnityEngine.InputSystem;
 
+// Sends the actor to the next waypoint each time the Move action is performed,
+// and drives the walk animation from the agent's speed
 public class ActorMovement : MonoBehaviour
 {
-    private static readonly int Speed = Animator.StringToHash("Velocity");
-    [SerializeField] private List<Transform> transgenders;
+    private static readonly int VelocityHash = Animator.StringToHash("Velocity");
+
     [SerializeField] private NavMeshAgent agent;
     [SerializeField] private Animator animator;
-    private int _counter;
-    
-    // This was necessary to avoid input device exclusivity with the new input system.
-    // ========================================
-    private InputAction _moveAction;
+    [SerializeField] private InputActionReference moveAction;
+    [SerializeField] private List<Transform> waypoints;
 
-    private void Awake()
+    private int waypointIndex;
+
+    private void OnEnable()
     {
-        
-        _moveAction = new InputAction(type: InputActionType.Button, binding: "<Keyboard>/space");
-        _moveAction.performed += MoveNext;
+        moveAction.action.performed += MoveToNextWaypoint;
+        moveAction.action.Enable();
     }
 
-    private void OnEnable() => _moveAction.Enable();
-
-    private void OnDisable() => _moveAction.Disable();
-    //================================================
-    
-    public void MoveNext(InputAction.CallbackContext context)
+    // The action is shared by both actors, so it is not disabled here
+    // (disabling it would stop the other actor too)
+    private void OnDisable()
     {
-        agent.SetDestination(transgenders[_counter].position);
-            
-        _counter++;
-        if (_counter >= transgenders.Count)
-            _counter = 0;
+        moveAction.action.performed -= MoveToNextWaypoint;
     }
 
-    private void OnAnimatorMove()
+    private void Update()
     {
-        animator.SetFloat(Speed, agent.velocity.magnitude);
+        animator.SetFloat(VelocityHash, agent.velocity.magnitude);
+    }
+
+    private void MoveToNextWaypoint(InputAction.CallbackContext context)
+    {
+        agent.SetDestination(waypoints[waypointIndex].position);
+        waypointIndex = (waypointIndex + 1) % waypoints.Count;
     }
 }

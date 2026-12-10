@@ -50,11 +50,16 @@ public class ClickToMoveController : MonoBehaviour
         nextMoveOrderTime = Time.time + moveOrderRepeatDelay;
         SelectedUnit.TryMoveTo(hit.point);
     }
-    
 
+    // Turns off the old unit's ring and turns on the new one's
     private void SelectUnit(Actor unit)
     {
-        // Keep your existing SelectUnit code here
+        if (SelectedUnit != null)
+            SelectedUnit.SetSelected(false);
+
         SelectedUnit = unit;
+
+        if (SelectedUnit != null)
+            SelectedUnit.SetSelected(true);
     }
 }

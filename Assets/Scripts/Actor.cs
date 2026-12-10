@@ -1,20 +1,19 @@
 using UnityEngine;
 using UnityEngine.AI;
 
-[RequireComponent(typeof(NavMeshAgent))]
+
 public class Actor : MonoBehaviour
 {
+    [SerializeField] private NavMeshAgent agent;
     [SerializeField] private Renderer selectionIndicator;
     [SerializeField] private float destinationTolerance = 1f;
 
-    private NavMeshAgent agent;
     private NavMeshPath path;
 
     public bool IsSelected { get; private set; }
 
     private void Awake()
     {
-        agent = GetComponent<NavMeshAgent>();
         path = new NavMeshPath();
         SetSelected(false);
     }
