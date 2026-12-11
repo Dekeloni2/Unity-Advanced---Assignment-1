@@ -23,8 +23,7 @@ public class Actor : MonoBehaviour
     {
         IsSelected = selected;
 
-        if (selectionIndicator != null)
-            selectionIndicator.enabled = selected;
+        selectionIndicator.enabled = selected;
     }
 
     // Moves only if the actor has a full path to the point

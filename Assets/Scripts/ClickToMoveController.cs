@@ -16,7 +16,7 @@ public class ClickToMoveController : MonoBehaviour
     private void Update()
     {
         Mouse mouse = Mouse.current;
-        if (mouse == null || inputCamera == null)
+        if (mouse == null)
             return;
 
         // Ignore clicks on UI buttons
@@ -34,6 +34,8 @@ public class ClickToMoveController : MonoBehaviour
         bool hasHit = Physics.Raycast(ray, out RaycastHit hit, raycastDistance,
             raycastLayers, QueryTriggerInteraction.Ignore);
 
+        // GetComponentInParent is required here: the clicked actor is only known at runtime,
+        // so it cannot be assigned in the Inspector.
         Actor clickedUnit = hasHit ? hit.collider.GetComponentInParent<Actor>() : null;
 
         if (selectPressed)
