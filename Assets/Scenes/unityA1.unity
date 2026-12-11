@@ -193,6 +193,55 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 400000, guid: 435e0e335035e3f47b6cb073d9957c07, type: 3}
   m_PrefabInstance: {fileID: 8870765}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &30161345
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 30161347}
+  - component: {fileID: 30161346}
+  m_Layer: 0
+  m_Name: MudZone
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &30161346
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 30161345}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35e95dc5ff2b64380880dd7ac5922847, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.AI.Navigation::Unity.AI.Navigation.NavMeshModifierVolume
+  m_SerializedVersion: 0
+  m_Size: {x: 4, y: 4, z: 6}
+  m_Center: {x: 0, y: 0, z: 0}
+  m_Area: 6
+  m_AffectedAgents: ffffffffi
+--- !u!4 &30161347
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 30161345}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -9.25223, y: 0.40842998, z: 2.25941}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1796690068}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &50819401
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1650,8 +1699,8 @@ MonoBehaviour:
   m_SerializedVersion: 0
   m_AgentTypeID: 1479372276
   m_CollectObjects: 1
-  m_Size: {x: 27.211395, y: 7.485934, z: 18.647362}
-  m_Center: {x: 4.0151367, y: 10.054866, z: 8.912117}
+  m_Size: {x: 27.211395, y: 5.979433, z: 18.647362}
+  m_Center: {x: 4.0151367, y: 10.808133, z: 8.912117}
   m_LayerMask:
     serializedVersion: 2
     m_Bits: 4294967295
@@ -2251,70 +2300,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 38335279662569219, guid: 34d3f526198dae440bb2ce6005d86055, type: 3}
   m_PrefabInstance: {fileID: 821546444}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &822005588
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 822005589}
-  - component: {fileID: 822005590}
-  m_Layer: 0
-  m_Name: Guard NavMesh Surface
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &822005589
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 822005588}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1796690068}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &822005590
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 822005588}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7a5ac11cc976e418e8d13136b07e1f52, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.AI.Navigation::Unity.AI.Navigation.NavMeshSurface
-  m_SerializedVersion: 0
-  m_AgentTypeID: -334000983
-  m_CollectObjects: 0
-  m_Size: {x: 10, y: 10, z: 10}
-  m_Center: {x: 0, y: 2, z: 0}
-  m_LayerMask:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_UseGeometry: 0
-  m_DefaultArea: 0
-  m_GenerateLinks: 0
-  m_IgnoreNavMeshAgent: 1
-  m_IgnoreNavMeshObstacle: 1
-  m_OverrideTileSize: 0
-  m_TileSize: 256
-  m_OverrideVoxelSize: 0
-  m_VoxelSize: 0.16666667
-  m_MinRegionArea: 2
-  m_NavMeshData: {fileID: 23800000, guid: 0b096f3628d0d084d9cdcdc2825c1473, type: 2}
-  m_BuildHeightMesh: 0
 --- !u!1001 &895044859
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2572,8 +2557,8 @@ MonoBehaviour:
   m_SerializedVersion: 0
   m_AgentTypeID: 1479372276
   m_CollectObjects: 1
-  m_Size: {x: 40.565853, y: 1.5936469, z: 15.826382}
-  m_Center: {x: -5.3371563, y: -2.203177, z: 7.379236}
+  m_Size: {x: 40.565853, y: 3.1, z: 15.826382}
+  m_Center: {x: -5.3371563, y: -1.45, z: 7.379236}
   m_LayerMask:
     serializedVersion: 2
     m_Bits: 4294967295
@@ -2797,7 +2782,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.AI.Navigation::Unity.AI.Navigation.NavMeshModifier
   m_SerializedVersion: 0
   m_OverrideArea: 1
-  m_Area: 3
+  m_Area: 4
   m_OverrideGenerateLinks: 0
   m_GenerateLinks: 0
   m_IgnoreFromBuild: 0
@@ -2850,8 +2835,8 @@ MonoBehaviour:
   m_SerializedVersion: 0
   m_AgentTypeID: -334000983
   m_CollectObjects: 1
-  m_Size: {x: 27.211395, y: 7.485934, z: 18.647362}
-  m_Center: {x: 4.0151367, y: 10.054866, z: 8.912117}
+  m_Size: {x: 27.211395, y: 5.979433, z: 18.647362}
+  m_Center: {x: 4.0151367, y: 10.808133, z: 8.912117}
   m_LayerMask:
     serializedVersion: 2
     m_Bits: 4294967295
@@ -3487,7 +3472,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1195386881}
   m_Layer: 0
-  m_Name: castle
+  m_Name: Castle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3564,70 +3549,6 @@ Transform:
   - {fileID: 1186602265}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1207528937
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1207528938}
-  - component: {fileID: 1207528939}
-  m_Layer: 0
-  m_Name: Peasant NavMesh Surface
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1207528938
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1207528937}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1796690068}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1207528939
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1207528937}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7a5ac11cc976e418e8d13136b07e1f52, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.AI.Navigation::Unity.AI.Navigation.NavMeshSurface
-  m_SerializedVersion: 0
-  m_AgentTypeID: 1479372276
-  m_CollectObjects: 0
-  m_Size: {x: 10, y: 10, z: 10}
-  m_Center: {x: 0, y: 2, z: 0}
-  m_LayerMask:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_UseGeometry: 0
-  m_DefaultArea: 0
-  m_GenerateLinks: 0
-  m_IgnoreNavMeshAgent: 1
-  m_IgnoreNavMeshObstacle: 1
-  m_OverrideTileSize: 0
-  m_TileSize: 256
-  m_OverrideVoxelSize: 0
-  m_VoxelSize: 0.1
-  m_MinRegionArea: 2
-  m_NavMeshData: {fileID: 23800000, guid: 5d04524503097bf479518474d7a088b6, type: 2}
-  m_BuildHeightMesh: 0
 --- !u!1001 &1216574163
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3996,8 +3917,8 @@ MonoBehaviour:
   m_SerializedVersion: 0
   m_AgentTypeID: -334000983
   m_CollectObjects: 1
-  m_Size: {x: 40.565853, y: 1.5936469, z: 15.826382}
-  m_Center: {x: -5.3371563, y: -2.203177, z: 7.379236}
+  m_Size: {x: 40.565853, y: 3.1, z: 15.826382}
+  m_Center: {x: -5.3371563, y: -1.45, z: 7.379236}
   m_LayerMask:
     serializedVersion: 2
     m_Bits: 4294967295
@@ -5288,6 +5209,10 @@ PrefabInstance:
       propertyPath: m_AgentTypeID
       value: -334000983
       objectReference: {fileID: 0}
+    - target: {fileID: 7114368934508935335, guid: 27b4c81e39aa3486dacaa10fcfa35ee8, type: 3}
+      propertyPath: m_WalkableMask
+      value: 4294967295
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
@@ -5301,6 +5226,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 2679832964887171559, guid: 27b4c81e39aa3486dacaa10fcfa35ee8, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1758721134}
+    - targetCorrespondingSourceObject: {fileID: 2679832964887171559, guid: 27b4c81e39aa3486dacaa10fcfa35ee8, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1758721135}
   m_SourcePrefab: {fileID: 100100000, guid: 27b4c81e39aa3486dacaa10fcfa35ee8, type: 3}
 --- !u!95 &1758721127 stripped
 Animator:
@@ -5355,6 +5283,23 @@ MonoBehaviour:
   agent: {fileID: 1758721132}
   selectionIndicator: {fileID: 299479783}
   destinationTolerance: 1
+--- !u!114 &1758721135
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 232107749}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f647a8efbaa621458b40411778b1b45, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ActorAreaCosts
+  agent: {fileID: 1758721132}
+  tallGrassCost: 1
+  fungesCost: 1.5
+  wetCost: 4
+  mudCost: 8
 --- !u!1001 &1790352282
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5464,10 +5409,9 @@ Transform:
   m_Children:
   - {fileID: 702955881}
   - {fileID: 962973751}
-  - {fileID: 1207528938}
-  - {fileID: 822005589}
   - {fileID: 1335720217}
   - {fileID: 905134945}
+  - {fileID: 30161347}
   - {fileID: 1989587402}
   - {fileID: 1352813389}
   m_Father: {fileID: 0}
@@ -5785,7 +5729,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.AI.Navigation::Unity.AI.Navigation.NavMeshModifier
   m_SerializedVersion: 0
   m_OverrideArea: 1
-  m_Area: 3
+  m_Area: 4
   m_OverrideGenerateLinks: 0
   m_GenerateLinks: 0
   m_IgnoreFromBuild: 0
@@ -6159,6 +6103,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8385655448711549269, guid: 699093e31967dcfe9bdadc20bf6b3241, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2130406051}
+    - targetCorrespondingSourceObject: {fileID: 8385655448711549269, guid: 699093e31967dcfe9bdadc20bf6b3241, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2130406052}
   m_SourcePrefab: {fileID: 100100000, guid: 699093e31967dcfe9bdadc20bf6b3241, type: 3}
 --- !u!95 &1960902643 stripped
 Animator:
@@ -6616,6 +6563,23 @@ MonoBehaviour:
   agent: {fileID: 2130406049}
   selectionIndicator: {fileID: 1864346405}
   destinationTolerance: 1
+--- !u!114 &2130406052
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1317801515}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f647a8efbaa621458b40411778b1b45, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ActorAreaCosts
+  agent: {fileID: 2130406049}
+  tallGrassCost: 2
+  fungesCost: 6
+  wetCost: 1.5
+  mudCost: 1
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

@@ -17,7 +17,7 @@ NavMeshProjectSettings:
     cost: 1.5
   - name: Wet
     cost: 2.5
-  - name: 
+  - name: Mud
     cost: 1
   - name: 
     cost: 1
